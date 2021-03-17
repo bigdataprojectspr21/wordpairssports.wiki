@@ -2,7 +2,7 @@
 
 1. Import all required libraries and spark configuration.
 2. Read the article using spark.
-3. Preporocessing of the data where we remove the unwanted symbols in the string.
+3. Preprocessing of the data where we remove the unwanted symbols in the string.
 4. The above articles contains the data of all categories but our task is to get the data only for the sports category.
 > * Get all the data belonging to the url's which has "sports" in it.
 > * After getting the sports data split the data of each paragraph using split function.
